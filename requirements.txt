@@ -1,0 +1,4 @@
+Django>=4.2
+PyMySQL>=1.0
+# Optional: mysqlclient (native driver) — install if you prefer
+# mysqlclient>=2.1
